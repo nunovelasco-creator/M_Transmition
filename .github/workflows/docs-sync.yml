@@ -67,7 +67,8 @@ jobs:
               'M_Healt':['apps/car_vitals/app.json'],
               'M_Service':['apps/service/app.json'],
               'M_signals':['apps/live_data/app.json'],
-              'M_Led':['apps/zf8hp/app.json'],
+              'M_Led':['apps/ambient_config/app.json'],
+              'M_Transmition':['apps/zf8hp/app.json'],
               'M_Hub':['M_Hub.csproj'],
           }
           versions=[]
