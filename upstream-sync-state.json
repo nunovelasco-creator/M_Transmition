@@ -1,0 +1,7 @@
+{
+  "upstream": "cauliflowermossgrape/idrive7-apps",
+  "branch": "main",
+  "commit": "9a04014fa14f5d160dc7649cf026c658d76ae140",
+  "upstreamVersion": "1.5.21",
+  "version": "1.5.22"
+}
