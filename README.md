@@ -1,5 +1,29 @@
 # M_Transmition
 
+<!-- M-UPSTREAM-DOCS:BEGIN -->
+## M_Transmition — adaptation of the original project
+
+**Upstream:** [cauliflowermossgrape/idrive7-apps](https://github.com/cauliflowermossgrape/idrive7-apps) · [accepted baseline 9a04014fa14f](https://github.com/cauliflowermossgrape/idrive7-apps/commit/9a04014fa14f5d160dc7649cf026c658d76ae140)
+
+**M-specific changes:** Custom name and approved icon; original layout, read-only logic and functions preserved.
+
+**Installing the M edition:** [M_STORE](https://github.com/nunovelasco-creator/M_STORE#current-status). Do not install the original edition with the same ID at the same time.
+
+### Original description and screenshots
+
+> Original screenshots and instructions describe the upstream project; they do not establish identical M layouts or physical validation.
+
+- **Transmission Config** — Experimental ZF 8HP monitor, read from the gearbox unit (EGS) over the head unit's own diagnostic link, no cable: live oil and electronics temperatures, shaft and engine speeds, gear and converter-clutch state; clutch fill-pressure and fast-fill corrections A–E with their evaluation counters; upshift / downshift / skip maps and cold upshift maps; time spent in each of 23 temperature bands; converter and engagement learning; the EGS fault memory; a browser for all 108 records it reads, and the 8HP applied-element reference. Read-only. Verified on a G22 (SGBD `0F25D0`) and read on a G20 330e's hybrid 8HP; any other EGS stops reading unless *EGS variant* is set to *Try any (unverified)*. Every page carries an EXPERIMENTAL badge. Details in [apps/zf8hp/README.md](apps/zf8hp/README.md).
+
+![Original zf8hp screenshot](https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/9a04014fa14f5d160dc7649cf026c658d76ae140/docs/screens/zf8hp.png)
+
+![Original zf8hp screenshot](https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/9a04014fa14f5d160dc7649cf026c658d76ae140/docs/screens/zf8hp_clutches.png)
+
+[Full original documentation and instructions](docs/upstream/README.md) · [Original license](docs/upstream/LICENSE.original)
+[Original project manual and full gallery](docs/upstream/PROJECT-README.md)
+
+<!-- M-UPSTREAM-DOCS:END -->
+
 ![M_Transmition icon](apps/zf8hp/icon.png)
 
 Independent adaptation of [Transmission Config](https://github.com/cauliflowermossgrape/idrive7-apps/tree/9a04014fa14f5d160dc7649cf026c658d76ae140/apps/zf8hp) for the M_STORE. Original source and MIT license retained. Changes: approved M_Transmition name and icon only; application ID `zf8hp`, settings and read-only diagnostic logic retained. Initial candidate 1.5.22 is based on upstream 1.5.21; package qualification and physical MGU validation are pending.
