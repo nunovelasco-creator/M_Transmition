@@ -5,17 +5,25 @@
 
 > Automatically generated from source, releases and catalog. This does not imply physical MGU validation. The descriptive sections below preserve project history.
 
-- **Latest change on main:** [142a6ff3](https://github.com/nunovelasco-creator/M_Transmition/commit/142a6ff32976a6f25155049a12fafab0ae05c21e) — 2026-12-17
+- **Latest change on main:** [13e0e152](https://github.com/nunovelasco-creator/M_Transmition/commit/13e0e152132c4cf27e93a7bd79e90327fb7d701a) — 2026-12-17
 - **Code and history:** [Commits](https://github.com/nunovelasco-creator/M_Transmition/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_Transmition/releases) · [Tests / Actions](https://github.com/nunovelasco-creator/M_Transmition/actions)
 - **Recorded upstream baseline:** [9a04014f](https://github.com/cauliflowermossgrape/idrive7-apps/commit/9a04014fa14f5d160dc7649cf026c658d76ae140)
 
+### Source versions
+
+| Component | Version | Source |
+|---|---|---|
+| M&#95;Transmition | 1.5.22 | [Manifest](https://github.com/nunovelasco-creator/M_Transmition/blob/main/apps/zf8hp/app.json) |
+
 ### Recent releases
 
-No versioned releases have been published in this repository yet.
+- [v1.5.22](https://github.com/nunovelasco-creator/M_Transmition/releases/tag/v1.5.22) — 2026-12-17
+- [Installation catalog](https://github.com/nunovelasco-creator/M_Transmition/releases/tag/catalog)
 - [See versions actually available in M_STORE](https://github.com/nunovelasco-creator/M_STORE#current-status)
 
 ### Recent changes
 
+- [13e0e152](https://github.com/nunovelasco-creator/M_Transmition/commit/13e0e152132c4cf27e93a7bd79e90327fb7d701a) · 2026-12-17 — Fix M&#95;Transmition documentation manifest mapping
 - [142a6ff3](https://github.com/nunovelasco-creator/M_Transmition/commit/142a6ff32976a6f25155049a12fafab0ae05c21e) · 2026-12-17 — docs: mirror original application documentation
 - [9099ab84](https://github.com/nunovelasco-creator/M_Transmition/commit/9099ab84e24eda14c8f93b7d6b436661f11bae24) · 2026-12-17 — Import pinned Transmission Config 1.5.21 as M&#95;Transmition 1.5.22 with approved branding and qualification workflows
 - [a03c2ca3](https://github.com/nunovelasco-creator/M_Transmition/commit/a03c2ca3216a393a515a8ae7d090359db0b14679) · 2026-12-17 — Initial commit
