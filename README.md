@@ -5,7 +5,7 @@
 
 > Automatically generated from source, releases and catalog. This does not imply physical MGU validation. The descriptive sections below preserve project history.
 
-- **Latest change on main:** [ad692cc9](https://github.com/nunovelasco-creator/M_Transmition/commit/ad692cc94d24f52f230e9d2a3642b8ef4bfac35f) — 2026-12-17
+- **Latest change on main:** [b63066a5](https://github.com/nunovelasco-creator/M_Transmition/commit/b63066a5790fbf1faeaa1ed7a064a3c7488169b8) — 2026-12-17
 - **Code and history:** [Commits](https://github.com/nunovelasco-creator/M_Transmition/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_Transmition/releases) · [Tests / Actions](https://github.com/nunovelasco-creator/M_Transmition/actions)
 - **Recorded upstream baseline:** [9a04014f](https://github.com/cauliflowermossgrape/idrive7-apps/commit/9a04014fa14f5d160dc7649cf026c658d76ae140)
 
@@ -13,7 +13,7 @@
 
 | Component | Version | Source |
 |---|---|---|
-| M&#95;Transmition | 1.5.23 | [Manifest](https://github.com/nunovelasco-creator/M_Transmition/blob/main/apps/zf8hp/app.json) |
+| M&#95;Transmition | 1.5.24 | [Manifest](https://github.com/nunovelasco-creator/M_Transmition/blob/main/apps/zf8hp/app.json) |
 
 ### Recent releases
 
@@ -24,6 +24,9 @@
 
 ### Recent changes
 
+- [b63066a5](https://github.com/nunovelasco-creator/M_Transmition/commit/b63066a5790fbf1faeaa1ed7a064a3c7488169b8) · 2026-12-17 — docs: mirror original application documentation
+- [395fd0ab](https://github.com/nunovelasco-creator/M_Transmition/commit/395fd0ab8bc171d55abbc4bed8d41b554a03d708) · 2026-12-17 — Qualify approved HD icon as new immutable 1.5.24 package
+- [aa45e9f4](https://github.com/nunovelasco-creator/M_Transmition/commit/aa45e9f4d21501eb66b141462909419964388538) · 2026-12-17 — Integrate approved M&#95;STORE HD 352px launcher icon
 - [ad692cc9](https://github.com/nunovelasco-creator/M_Transmition/commit/ad692cc94d24f52f230e9d2a3642b8ef4bfac35f) · 2026-12-17 — Apply approved premium launcher icon &#40;1.5.23&#41;
 - [13e0e152](https://github.com/nunovelasco-creator/M_Transmition/commit/13e0e152132c4cf27e93a7bd79e90327fb7d701a) · 2026-12-17 — Fix M&#95;Transmition documentation manifest mapping
 - [142a6ff3](https://github.com/nunovelasco-creator/M_Transmition/commit/142a6ff32976a6f25155049a12fafab0ae05c21e) · 2026-12-17 — docs: mirror original application documentation
