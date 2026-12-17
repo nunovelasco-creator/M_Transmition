@@ -1,5 +1,27 @@
 # M_Transmition
 
+<!-- M-DOCS:BEGIN -->
+## Current status
+
+> Automatically generated from source, releases and catalog. This does not imply physical MGU validation. The descriptive sections below preserve project history.
+
+- **Latest change on main:** [142a6ff3](https://github.com/nunovelasco-creator/M_Transmition/commit/142a6ff32976a6f25155049a12fafab0ae05c21e) — 2026-12-17
+- **Code and history:** [Commits](https://github.com/nunovelasco-creator/M_Transmition/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_Transmition/releases) · [Tests / Actions](https://github.com/nunovelasco-creator/M_Transmition/actions)
+- **Recorded upstream baseline:** [9a04014f](https://github.com/cauliflowermossgrape/idrive7-apps/commit/9a04014fa14f5d160dc7649cf026c658d76ae140)
+
+### Recent releases
+
+No versioned releases have been published in this repository yet.
+- [See versions actually available in M_STORE](https://github.com/nunovelasco-creator/M_STORE#current-status)
+
+### Recent changes
+
+- [142a6ff3](https://github.com/nunovelasco-creator/M_Transmition/commit/142a6ff32976a6f25155049a12fafab0ae05c21e) · 2026-12-17 — docs: mirror original application documentation
+- [9099ab84](https://github.com/nunovelasco-creator/M_Transmition/commit/9099ab84e24eda14c8f93b7d6b436661f11bae24) · 2026-12-17 — Import pinned Transmission Config 1.5.21 as M&#95;Transmition 1.5.22 with approved branding and qualification workflows
+- [a03c2ca3](https://github.com/nunovelasco-creator/M_Transmition/commit/a03c2ca3216a393a515a8ae7d090359db0b14679) · 2026-12-17 — Initial commit
+
+<!-- M-DOCS:END -->
+
 <!-- M-UPSTREAM-DOCS:BEGIN -->
 ## M_Transmition — adaptation of the original project
 
