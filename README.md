@@ -17,6 +17,7 @@
 
 ### Recent releases
 
+- [v1.5.23](https://github.com/nunovelasco-creator/M_Transmition/releases/tag/v1.5.23) — 2026-12-17
 - [v1.5.22](https://github.com/nunovelasco-creator/M_Transmition/releases/tag/v1.5.22) — 2026-12-17
 - [Installation catalog](https://github.com/nunovelasco-creator/M_Transmition/releases/tag/catalog)
 - [See versions actually available in M_STORE](https://github.com/nunovelasco-creator/M_STORE#current-status)
