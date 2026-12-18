@@ -1,5 +1,26 @@
 # M_Transmition
 
+<!-- M-PROJECT-UPDATE:BEGIN -->
+<img src="apps/zf8hp/icon.png" alt="M_Transmition launcher icon" width="144" />
+
+## Latest project update — 2026-12-18
+
+The original ZF 8HP data and controller protections are retained with the approved M branding. Source 1.5.24 was qualified; central 1.5.25 uses native-size launcher artwork. New shared-infrastructure changes remain subject to review.
+
+[Approved HD icon master](https://github.com/nunovelasco-creator/M_STORE/blob/main/branding/hd-352/M_Transmition.png) · [Source history](https://github.com/nunovelasco-creator/M_Transmition/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_Transmition/releases)
+<!-- M-PROJECT-UPDATE:END -->
+
+
+<!-- M-DISTRIBUTION:BEGIN -->
+## M_STORE distribution
+
+**Status checked on 2026-12-18:** **M_Transmition 1.5.25** is present in the central catalog (installation ID `zf8hp`). Available — physical validation pending. The central package version may differ from the source release; catalog inclusion does not itself establish physical validation.
+
+[Current catalog](https://github.com/nunovelasco-creator/M_STORE/blob/main/catalog.json) · [Sync status](https://github.com/nunovelasco-creator/M_STORE/blob/main/status.json) · [Integration policy](https://github.com/nunovelasco-creator/M_STORE/blob/main/UPSTREAM_POLICY.md)
+
+The live catalog takes precedence over this dated snapshot.
+<!-- M-DISTRIBUTION:END -->
+
 <!-- M-DOCS:BEGIN -->
 ## Current status
 
@@ -60,8 +81,6 @@
 [Latest original documentation — not necessarily integrated](docs/upstream/LATEST-ORIGINAL.md)
 
 <!-- M-UPSTREAM-DOCS:END -->
-
-![M_Transmition icon](apps/zf8hp/icon.png)
 
 Independent adaptation of [Transmission Config](https://github.com/cauliflowermossgrape/idrive7-apps/tree/9a04014fa14f5d160dc7649cf026c658d76ae140/apps/zf8hp) for the M_STORE. Original source and MIT license retained. Changes: approved M_Transmition name and icon only; application ID `zf8hp`, settings and read-only diagnostic logic retained. Initial candidate 1.5.22 is based on upstream 1.5.21; package qualification and physical MGU validation are pending.
 
